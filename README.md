@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi there, I'm Nouah Chames Eddine 👋</h1>
+  <h1>Hi there, I'm Chames-Eddine Nouah 👋</h1>
 
   <a href="https://nouahchams.tech">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3600&pause=2200&color=7EE787&center=true&vCenter=true&width=540&lines=C+%26+Linux+Systems+Programmer;Full-Stack+Web+Developer;Store+Owner+%26+E-Commerce+Builder" alt="Roles" />
@@ -18,7 +18,7 @@
 
 ### 👋 About Me
 
-Hi! I'm **Nouah Chames Eddine**, a final-year Computer Science student from Algeria. I enjoy understanding how software works close to the hardware — from writing deterministic, memory-safe C programs on Linux to building clean, responsive web applications with React and TypeScript.
+Hi! I'm **Chames-Eddine Nouah**, a final-year Computer Science student from Algeria. I enjoy understanding how software works close to the hardware — from writing deterministic, memory-safe C programs on Linux to building clean, responsive web applications with React and TypeScript.
 
 Alongside software development, I have strong hands-on experience in **sales, customer acquisition, and e-commerce operations** — working as a **Store Owner** running my own physical retail business and scaling online ventures that generate hundreds of daily orders.
 
